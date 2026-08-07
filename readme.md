@@ -1,4 +1,4 @@
-# Python Strings and Conditionals Quick Reference
+# Python Strings and Conditional logic Practice
 
 ## Strings
 A string is an ordered, immutable sequence of characters.
